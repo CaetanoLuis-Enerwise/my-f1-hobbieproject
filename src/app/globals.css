@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --f1-red: #e10600;
+    --f1-carbon: #0a0a0c;
+    --f1-surface: #111217;
+    --f1-border: rgba(255, 255, 255, 0.08);
+  }
+
+  body {
+    background-color: #070709;
+    color: #e5e7eb;
+    font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom motorsport styling */
+.f1-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.f1-carbon-pattern {
+  background: 
+    linear-gradient(27deg, #101115 5px, transparent 5px) 0 5px,
+    linear-gradient(207deg, #101115 5px, transparent 5px) 10px 0px,
+    linear-gradient(27deg, #161820 5px, transparent 5px) 0px 10px,
+    linear-gradient(207deg, #161820 5px, transparent 5px) 10px 5px,
+    linear-gradient(90deg, #0e0f14 10px, transparent 10px),
+    linear-gradient(#0b0c10 25%, #08090c 25%, #08090c 50%, transparent 50%, transparent 75%, #14161c 75%, #14161c);
+  background-color: #0a0b0e;
+  background-size: 20px 20px;
+}
+
+/* Racing line red indicator glow */
+.f1-glow-red {
+  box-shadow: 0 0 25px -4px rgba(225, 6, 0, 0.35);
+}
+
+.f1-glow-subtle {
+  box-shadow: 0 0 15px -2px rgba(255, 255, 255, 0.04);
+}
+
+/* Custom telemetry scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08090c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232630;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e10600;
+}
